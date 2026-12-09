@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Cines.BLL/Cines.BLL.csproj" />
+  <Project Path="Cines.DAL/Cines.DAL.csproj" />
+  <Project Path="Cines.Entity/Cines.Entity.csproj" />
+  <Project Path="Cines.IOC/Cines.IOC.csproj" />
+  <Project Path="Cines.UI/Cines.UI.csproj" />
+</Solution>

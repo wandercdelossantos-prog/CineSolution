@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Cines.DAL\Cines.DAL.csproj" />
+    <ProjectReference Include="..\Cines.Entity\Cines.Entity.csproj" />
+  </ItemGroup>
+
+</Project>
