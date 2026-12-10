@@ -47,6 +47,9 @@ namespace Cines.BLL.Services
             if (string.IsNullOrWhiteSpace(cine.Calle))
                 throw new Exception("La calle es obligatoria.");
 
+            if (string.IsNullOrWhiteSpace(cine.Numero))
+                throw new Exception("El número del establecimiento es obligatorio.");
+
             if (string.IsNullOrWhiteSpace(cine.Telefono))
                 throw new Exception("El teléfono es obligatorio.");
         }

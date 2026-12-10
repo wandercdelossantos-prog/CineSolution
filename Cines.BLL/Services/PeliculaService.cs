@@ -47,6 +47,12 @@ namespace Cines.BLL.Services
             if (string.IsNullOrWhiteSpace(pelicula.Director))
                 throw new Exception("El director es obligatorio.");
 
+            if (string.IsNullOrWhiteSpace(pelicula.Genero))
+                throw new Exception("El género es obligatorio.");
+
+            if (string.IsNullOrWhiteSpace(pelicula.Clasificacion))
+                throw new Exception("La clasificación es obligatoria.");
+
             if (pelicula.DuracionMinutos <= 0)
                 throw new Exception("La duración debe ser mayor que cero.");
         }
